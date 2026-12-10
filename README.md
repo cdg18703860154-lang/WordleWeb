@@ -6,6 +6,9 @@
 My own list of Wordle-like games and other assorted variations of this game format. Hope people enjoy and contribute to this!
 
 
+# [Krillion Marvel](https://krillionmarvel.org/)
+- [Krillion Marvel](https://krillionmarvel.org/) Free daily browser quiz about the Marvel Cinematic Universe. Type answers to seven timed prompts. Less common correct answers earn more points and lift your flight. Practice and Unlimited are separate modes. An unofficial fan game.
+
 # [Movie Chat](https://moviechat.es)
 - [Movie Chat](https://moviechat.es) a daily movie guessing game: one secret film a day, the same for everyone. You start with only the decade and ask an AI up to 10 yes/no questions ("Is it animated?", "Is Tom Hanks in it?"), with a hint after five, then get three guesses. Spoiler-free sharing, optional streaks and a friends leaderboard. English and Spanish. Free, no ads, no sign-up needed. Published on December 9, 2026
 
